@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CertificateAuthority_CA/CertificateAuthority_CA.csproj" Id="300881d0-ab58-488a-bf11-0d972328d50c" />
+  <Project Path="SecureClient/SecureClient.csproj" Id="0601b064-5f9a-4bec-862e-9976c414a459" />
+  <Project Path="SecurityLibrary/SecurityLibrary.csproj" Id="db967ff2-21b2-468b-91d8-571da081e853" />
+</Solution>
